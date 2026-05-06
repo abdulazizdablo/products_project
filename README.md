@@ -18,3 +18,4 @@ MySQL Database manager
 
 
 
+// Bug fixes applied
